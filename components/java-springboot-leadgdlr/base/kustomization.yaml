@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:         
+  argocd/app-name: java-springboot-leadgdlr
+  janus-idp.io/tekton: java-springboot-leadgdlr
+  backstage.io/kubernetes-id: java-springboot-leadgdlr
+  backstage.io/kubernetes-namespace: tssc-app 
+  app.kubernetes.io/part-of: java-springboot-leadgdlr
+resources:
+  - deployment.yaml
+  - route.yaml
+  - service.yaml
