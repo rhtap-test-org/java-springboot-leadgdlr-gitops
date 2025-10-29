@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-appstudio/rhtap-task-runner:latest
+      - image: quay.io/tsscui/java-springboot-leadgdlr:210152e5cb7850c15ae74f734a76770688acbd8e@sha256:5bbac00856bf9d76fa4c1ad1bd2fa1777804fed8dee451b38827f3132f14b68b
         name: container-image  
